@@ -70,14 +70,18 @@ pip install -U pip
 pip install -r requirements.txt
 ```
 
-- synchronize Django and runserver
+- Restart the virtual environment if needed (most likely) and allow the port for accessing the app (or use other firewall method)
 ```
-python manage.py migrate
-python manage.py runserver
-```
-
-- Allow the port for accessing the app (or use other firewall method)
-
-```
+deactivate
 sudo ufw allow 8000
 ```
+
+- Synchronize Django and runserver
+```
+python manage.py migrate
+python manage.py runserver YOURIPADDRESS:PORTNUMBER
+```
+
+
+
+- If everything went well, grab a soda and go for a walk
