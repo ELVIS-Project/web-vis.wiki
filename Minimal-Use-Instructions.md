@@ -1,4 +1,4 @@
-This set of instructions explain the basic use plotting
+This set of instructions explain the basic use plotting of the VIS webapp
 
 ## Basic setup
 - Choose and upload XML file with symbolic music notation.
