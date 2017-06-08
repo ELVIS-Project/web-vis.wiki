@@ -24,7 +24,7 @@ sudo -i R
 install.packages(‘ggplot2’)
 ```
 
-- Install Lilypond (follow instructions on http://lilypond.org/macos-x.html for your OS)
+- Install Lilypond (follow instructions on http://lilypond.org/macos-x.html for Mac OS)
 
 ```
 sudo apt install lilypond
