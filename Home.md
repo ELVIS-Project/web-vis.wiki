@@ -73,6 +73,7 @@ pip install -r requirements.txt
 - Restart the virtual environment if needed (most likely) and allow the port for accessing the app (or use other firewall method)
 ```
 deactivate
+source webvis/bin/activate
 sudo ufw allow 8000
 ```
 
