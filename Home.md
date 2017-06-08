@@ -76,3 +76,8 @@ python manage.py migrate
 python manage.py runserver
 ```
 
+- Allow the port for accessing the app (or use other firewall method)
+
+```
+sudo ufw allow 8000
+```
