@@ -1,22 +1,34 @@
-This set of instructions explain the basic use plotting of the VIS webapp
+First, you need some symbolic music in MusicXML format. Our [ELVIS Database](https://database.elvisproject.ca/) is a good place to look! (We're currently developing software to work with more formats, such as [MEI](http://music-encoding.org/), but you’ll need MusicXML for this application.) You can also export as MusicXML from a notation editor such as [Musescore](https://musescore.org/).
 
-## Basic setup
-- Choose and upload XML file with symbolic music notation.
-- Click on the file you uploaded (the color turns dark blue)
-- select the image you are interested in, and hit “Next”
-- Select the filename you are interested in clicking on it and then press on “Global Settings”
-- Click “Done” with your selections
-- Now go to “Settings for selected pieces”
-- Choose the part names you are interested in and click on “Add part combination”. The chosen part combinations should appear on the “Part Combinations” text box. The “Offset Interval” must be set (although it says optional) to your desired interval (e.g., 1). Hit “Save”
-- Click again on the piece filename (it will turn dark blue), and click “Next”
+## Import
 
-## Experiments:
-- Choose “Intervals” and ”Table”, hit “Visualize”,  and you will get a table with the number of occurrences of the intervals in the piece.
-- Choose “Intervals” and ”Bar graph”, hit “Visualize”,  and you will get a histogram with the number of occurrences of the intervals in the piece.
-- Choose “Intervals” and ”Annotated score”, hit “Visualize”,  and you will get a histogram with the number of occurrences of the intervals in the piece.
-- Choose “Intervals n-grams” and ”Annotated score”, hit “Visualize”,  and you will get a table with the number of occurrences of the n-grams in the piece.
+- Click "Browse" to choose your file(s), then hit "Upload". You can upload and run multiple files.
+- Click on the file name or hit “Select all” — the file will be highlighted in dark blue
+- Once you have selected your file(s), hit “Next” to move to the Analysis Settings
 
-If everything went well, grab a soda and go for a walk.
+## Analysis Settings
+
+- Select your file by clicking on it then click on “Global settings” in the upper right
+- Choose your settings for Interval Quality and Octaves, then click “Done”
+- Now click on “Settings for selected”
+- Check the boxes for the part names you are interested in and click on “Add part combination”. Your chosen part combinations will appear in the “Part Combinations” text box. 
+- Even though it says “optional” , you must set the Offset Interval (e.g., 1). 
+- Hit “Save”
+- Click on the piece filename again (it will turn dark blue), and click “Next” to move to Experiment Settings
+
+## Experiments Settings:
+
+Choose either Intervals or Interval n-grams and visualize results on a table, bar graph, or annotated score. Optional filters allow you to refine your results.
+
+**Intervals**
+- Table yields a tally of the different kinds of intervals in the piece, ranked from most to least frequent
+- Bar graph is another way to visualize this result
+- Annotated score will label where the intervals occur in the piece at whatever offset you indicated
+
+**Interval n-grams**
+- choose the length of n-gram you wish to study
+- Results are the same as for Intervals, although there are some issues with the text spacing in the Bar graph for n-grams that make it hard to interpret
+
 
 
 
