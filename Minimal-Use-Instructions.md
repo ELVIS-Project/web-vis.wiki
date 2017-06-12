@@ -1,4 +1,6 @@
-First, you need some symbolic music in MusicXML format. Our [ELVIS Database](https://database.elvisproject.ca/) is a good place to look! (We're currently developing software to work with more formats, such as [MEI](http://music-encoding.org/), but you’ll need MusicXML for this application.) You can also export as MusicXML from a notation editor such as [Musescore](https://musescore.org/).
+First, you need some symbolic music in one of the following formats:
+
+abc, braille, capella, cttxt, har, humdrum, ipython, lily, lilypond, mei, midi, musedata, musicxml, noteworthy, noteworthytext, rntext, romantext, scala. t, text, textline, tinynotation, txt, vexflow, xml 
 
 ## Import
 
