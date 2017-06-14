@@ -74,7 +74,7 @@ pip install -r requirements.txt
 ```
 deactivate
 source webvis/bin/activate
-sudo ufw allow 8000
+sudo ufw allow PORTNUMBER
 ```
 
 - Synchronize Django and runserver
